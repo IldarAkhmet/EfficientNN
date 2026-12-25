@@ -1,0 +1,27 @@
+{
+  "method": "uncertainty_entropy",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 2,
+  "best_val_accuracy": 0.6743119266055045,
+  "best_val_f1": 0.7210216110019646,
+  "final_val_accuracy": 0.6536697247706422,
+  "final_val_f1": 0.7123809523809523,
+  "final_val_loss": 1.0942752919065843,
+  "train_seconds": 252.03199449996464,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 854390,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed",
+  "selection_seconds": 0.006478699971921742,
+  "proxy_seconds": 61.112411899957806,
+  "proxy_model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "embedding_seconds": 0,
+  "embedding_model": null,
+  "notes": "Proxy and embedding times are shared one-time costs; do not sum across methods."
+}

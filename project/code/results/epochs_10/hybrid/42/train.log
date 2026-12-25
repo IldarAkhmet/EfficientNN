@@ -1,0 +1,45 @@
+D:\Projects\ITMO\EfficientNN\venv\Lib\site-packages\torch\cuda\__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Map:   0%|          | 0/6735 [00:00<?, ? examples/s]Map:  59%|#####9    | 4000/6735 [00:00<00:00, 24536.42 examples/s]Map: 100%|##########| 6735/6735 [00:00<00:00, 16468.67 examples/s]Map: 100%|##########| 6735/6735 [00:00<00:00, 17035.21 examples/s]
+Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights:  30%|###       | 41/136 [00:00<00:00, 394.09it/s]Loading weights:  66%|######6   | 90/136 [00:00<00:00, 439.62it/s]Loading weights: 100%|##########| 136/136 [00:00<00:00, 455.66it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-base
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{"epoch": 1, "train_loss": 0.6294422152932697, "val_loss": 0.3664436001296437, "val_accuracy": 0.8658256880733946, "val_f1": 0.8698553948832035, "train_seconds": 26.61348389997147}
+{"epoch": 2, "train_loss": 0.43265786798423367, "val_loss": 0.23041785583583588, "val_accuracy": 0.9231651376146789, "val_f1": 0.9254727474972191, "train_seconds": 26.130219500046223}
+{"epoch": 3, "train_loss": 0.25712317854896155, "val_loss": 0.2375690457881044, "val_accuracy": 0.9174311926605505, "val_f1": 0.9183673469387755, "train_seconds": 26.119166500051506}
+{"epoch": 4, "train_loss": 0.11505709894958388, "val_loss": 0.28944115504759166, "val_accuracy": 0.9185779816513762, "val_f1": 0.9195922989807475, "train_seconds": 25.939619799959473}
+{"epoch": 5, "train_loss": 0.04457771580088289, "val_loss": 0.4235340319221429, "val_accuracy": 0.9059633027522935, "val_f1": 0.9114470842332614, "train_seconds": 26.087970900000073}
+{"epoch": 6, "train_loss": 0.018824670140776, "val_loss": 0.454884000186629, "val_accuracy": 0.9105504587155964, "val_f1": 0.9157667386609071, "train_seconds": 26.212275100057013}
+{"epoch": 7, "train_loss": 0.01918499349233084, "val_loss": 0.43111365684094505, "val_accuracy": 0.9162844036697247, "val_f1": 0.9187986651835373, "train_seconds": 26.152605999959633}
+{"epoch": 8, "train_loss": 0.005332365975591502, "val_loss": 0.4781826593755069, "val_accuracy": 0.9185779816513762, "val_f1": 0.9211986681465039, "train_seconds": 26.036392700043507}
+{"epoch": 9, "train_loss": 0.0025883554114438817, "val_loss": 0.5072878268024021, "val_accuracy": 0.9162844036697247, "val_f1": 0.9193370165745857, "train_seconds": 26.189326300052926}
+{"epoch": 10, "train_loss": 0.001811810349135932, "val_loss": 0.5109402017450011, "val_accuracy": 0.9185779816513762, "val_f1": 0.9211986681465039, "train_seconds": 26.10887570003979}
+{
+  "method": "hybrid",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 2,
+  "best_val_accuracy": 0.9231651376146789,
+  "best_val_f1": 0.9254727474972191,
+  "final_val_accuracy": 0.9185779816513762,
+  "final_val_f1": 0.9211986681465039,
+  "final_val_loss": 0.5109402017450011,
+  "train_seconds": 261.5899364001816,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 975290,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed"
+}

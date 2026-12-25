@@ -1,0 +1,27 @@
+{
+  "method": "diversity_kcenter",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 3,
+  "best_val_accuracy": 0.9231651376146789,
+  "best_val_f1": 0.9241223103057757,
+  "final_val_accuracy": 0.911697247706422,
+  "final_val_f1": 0.9141583054626533,
+  "final_val_loss": 0.4370449082584146,
+  "train_seconds": 257.88626080018,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 993530,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed",
+  "selection_seconds": 1.1268632999854162,
+  "proxy_seconds": 61.112411899957806,
+  "proxy_model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "embedding_seconds": 25.77456039993558,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "notes": "Proxy and embedding times are shared one-time costs; do not sum across methods."
+}

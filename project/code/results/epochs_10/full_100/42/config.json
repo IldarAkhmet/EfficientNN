@@ -1,0 +1,12 @@
+{
+  "method": "full_100",
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "max_length": 128,
+  "save_model": false,
+  "model": "answerdotai/ModernBERT-base",
+  "n_train": 67349,
+  "device": "NVIDIA GeForce RTX 5060 Ti"
+}

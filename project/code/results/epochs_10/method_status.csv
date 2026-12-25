@@ -1,0 +1,9 @@
+method,status,notes
+easy_loss,completed,
+hard_loss,completed,
+uncertainty_entropy,completed,
+uncertainty_margin,equivalent,equivalent_to=uncertainty_entropy
+el2n,equivalent,equivalent_to=hard_loss
+diversity_kmeans,completed,
+diversity_kcenter,completed,
+hybrid,completed,

@@ -1,0 +1,35 @@
+{
+  "method": "random75_hard25",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 11.0,
+  "length_mean": 14.195991091314031,
+  "length_p90": 28.0,
+  "length_max": 65,
+  "mean_proxy_loss": 0.394446517664388,
+  "examples": [
+    {
+      "index": 1866,
+      "label": 0,
+      "tokens": 4,
+      "sentence": "expected "
+    },
+    {
+      "index": 38478,
+      "label": 1,
+      "tokens": 11,
+      "sentence": "should give `` scratch '' a second look "
+    },
+    {
+      "index": 19493,
+      "label": 1,
+      "tokens": 65,
+      "sentence": "'s hard to imagine anyone managing to steal a movie not only from charismatic rising star jake gyllenhaal but also from accomplished oscar winners susan sarandon , dustin hoffman and holly hunter , yet newcomer ellen pompeo pulls off the feat with aplomb "
+    }
+  ],
+  "embedding_diversity": 0.8428363420504591
+}

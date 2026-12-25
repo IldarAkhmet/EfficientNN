@@ -1,0 +1,35 @@
+{
+  "method": "shortest",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 5.0,
+  "length_mean": 5.219153674832962,
+  "length_p90": 6.0,
+  "length_max": 6,
+  "mean_proxy_loss": 0.05032717794676202,
+  "examples": [
+    {
+      "index": 134,
+      "label": 0,
+      "tokens": 4,
+      "sentence": "collapse "
+    },
+    {
+      "index": 45628,
+      "label": 1,
+      "tokens": 5,
+      "sentence": "amused "
+    },
+    {
+      "index": 31224,
+      "label": 0,
+      "tokens": 6,
+      "sentence": "a thin notion "
+    }
+  ],
+  "embedding_diversity": 0.7928230235405883
+}

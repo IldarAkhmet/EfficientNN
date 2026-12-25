@@ -1,0 +1,35 @@
+{
+  "method": "easy_loss",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 11.0,
+  "length_mean": 13.587973273942094,
+  "length_p90": 26.0,
+  "length_max": 64,
+  "mean_proxy_loss": 0.00015016018230977205,
+  "examples": [
+    {
+      "index": 2727,
+      "label": 0,
+      "tokens": 4,
+      "sentence": "pathetic "
+    },
+    {
+      "index": 13665,
+      "label": 1,
+      "tokens": 11,
+      "sentence": "very entertaining , thought-provoking film "
+    },
+    {
+      "index": 21750,
+      "label": 1,
+      "tokens": 64,
+      "sentence": "there are n't too many films that can be as simultaneously funny , offbeat and heartwarming ( without a thick shmear of the goo , at least ) , but `` elling '' manages to do all three quite well , making it one of the year 's most enjoyable releases . "
+    }
+  ],
+  "embedding_diversity": 0.7870082778229821
+}

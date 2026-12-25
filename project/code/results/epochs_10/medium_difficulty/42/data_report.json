@@ -1,0 +1,35 @@
+{
+  "method": "medium_difficulty",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 13.0,
+  "length_mean": 16.137490720118784,
+  "length_p90": 31.0,
+  "length_max": 68,
+  "mean_proxy_loss": 0.00032907466361962627,
+  "examples": [
+    {
+      "index": 790,
+      "label": 1,
+      "tokens": 4,
+      "sentence": "thank "
+    },
+    {
+      "index": 30574,
+      "label": 0,
+      "tokens": 13,
+      "sentence": "lots of boring talking heads , etc. -- "
+    },
+    {
+      "index": 42423,
+      "label": 1,
+      "tokens": 68,
+      "sentence": "it 's hard to imagine anyone managing to steal a movie not only from charismatic rising star jake gyllenhaal but also from accomplished oscar winners susan sarandon , dustin hoffman and holly hunter , yet newcomer ellen pompeo pulls off the feat with aplomb . "
+    }
+  ],
+  "embedding_diversity": 0.8407727951914827
+}

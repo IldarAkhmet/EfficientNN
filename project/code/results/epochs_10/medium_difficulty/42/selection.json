@@ -1,0 +1,21 @@
+{
+  "method": "medium_difficulty",
+  "seed": 42,
+  "rule": "Uniform sample from loss ranks [40%, 60%) within each class; ties broken by train index",
+  "percentile_windows": {
+    "0": {
+      "rank_start_inclusive": 11912,
+      "rank_stop_exclusive": 17868,
+      "candidates": 5956,
+      "min_loss": 0.00033765770795601244,
+      "max_loss": 0.0006621287390911493
+    },
+    "1": {
+      "rank_start_inclusive": 15027,
+      "rank_stop_exclusive": 22541,
+      "candidates": 7514,
+      "min_loss": 0.00017107996384788373,
+      "max_loss": 0.00029228428422380033
+    }
+  }
+}

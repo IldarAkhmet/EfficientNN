@@ -1,0 +1,35 @@
+{
+  "method": "el2n",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 10.0,
+  "length_mean": 12.742242019302154,
+  "length_p90": 25.0,
+  "length_max": 64,
+  "mean_proxy_loss": 0.4012132541480748,
+  "examples": [
+    {
+      "index": 331,
+      "label": 1,
+      "tokens": 4,
+      "sentence": "men "
+    },
+    {
+      "index": 16707,
+      "label": 0,
+      "tokens": 10,
+      "sentence": "to proceed as the world implodes "
+    },
+    {
+      "index": 7444,
+      "label": 1,
+      "tokens": 64,
+      "sentence": "( city ) reminds us how realistically nuanced a robert de niro performance can be when he is not more lucratively engaged in the shameless self-caricature of ` analyze this ' ( 1999 ) and ` analyze that , ' promised ( or threatened ) for later this year . "
+    }
+  ],
+  "embedding_diversity": 0.8576862762964196
+}

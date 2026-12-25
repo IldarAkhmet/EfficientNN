@@ -1,0 +1,27 @@
+{
+  "method": "random75_hard25",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 6,
+  "best_val_accuracy": 0.9128440366972477,
+  "best_val_f1": 0.9136363636363637,
+  "final_val_accuracy": 0.9105504587155964,
+  "final_val_f1": 0.9142857142857143,
+  "final_val_loss": 0.40765983115779153,
+  "train_seconds": 257.7027613002574,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 956100,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed",
+  "selection_seconds": 0.0049100000178441405,
+  "proxy_seconds": 61.112411899957806,
+  "proxy_model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "hard_fraction_requested": 0.25,
+  "selection_rule": "Top proxy-loss examples from the existing hard pool; random component sampled from train excluding the complete hard pool, separately per class",
+  "notes": "Proxy scores reused; proxy time is a shared one-time cost."
+}

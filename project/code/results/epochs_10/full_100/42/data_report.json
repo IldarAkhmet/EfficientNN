@@ -1,0 +1,35 @@
+{
+  "method": "full_100",
+  "n": 67349,
+  "class_counts": {
+    "0": 29780,
+    "1": 37569
+  },
+  "length_min": 4,
+  "length_median": 11.0,
+  "length_mean": 14.617485040609363,
+  "length_p90": 28.0,
+  "length_max": 68,
+  "mean_proxy_loss": 0.040654315125644436,
+  "examples": [
+    {
+      "index": 134,
+      "label": 0,
+      "tokens": 4,
+      "sentence": "collapse "
+    },
+    {
+      "index": 61890,
+      "label": 0,
+      "tokens": 11,
+      "sentence": "more contemptuous of the single female population "
+    },
+    {
+      "index": 42423,
+      "label": 1,
+      "tokens": 68,
+      "sentence": "it 's hard to imagine anyone managing to steal a movie not only from charismatic rising star jake gyllenhaal but also from accomplished oscar winners susan sarandon , dustin hoffman and holly hunter , yet newcomer ellen pompeo pulls off the feat with aplomb . "
+    }
+  ],
+  "embedding_diversity": 0.8391520173581449
+}

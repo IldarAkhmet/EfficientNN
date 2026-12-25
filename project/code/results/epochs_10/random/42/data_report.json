@@ -1,0 +1,35 @@
+{
+  "method": "random",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 11.0,
+  "length_mean": 14.562286562731996,
+  "length_p90": 28.0,
+  "length_max": 63,
+  "mean_proxy_loss": 0.03601703109693598,
+  "examples": [
+    {
+      "index": 2157,
+      "label": 0,
+      "tokens": 4,
+      "sentence": "critical "
+    },
+    {
+      "index": 59204,
+      "label": 1,
+      "tokens": 11,
+      "sentence": "your toes wo n't still be tapping "
+    },
+    {
+      "index": 52715,
+      "label": 1,
+      "tokens": 63,
+      "sentence": "would be an unendurable viewing experience for this ultra-provincial new yorker if 26-year-old reese witherspoon were not on hand to inject her pure fantasy character , melanie carmichael , with a massive infusion of old-fashioned hollywood magic . "
+    }
+  ],
+  "embedding_diversity": 0.8386237587617444
+}

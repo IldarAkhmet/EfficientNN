@@ -1,0 +1,35 @@
+{
+  "method": "hybrid",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 11.0,
+  "length_mean": 14.480920564216778,
+  "length_p90": 28.0,
+  "length_max": 62,
+  "mean_proxy_loss": 0.1322953844463707,
+  "examples": [
+    {
+      "index": 331,
+      "label": 1,
+      "tokens": 4,
+      "sentence": "men "
+    },
+    {
+      "index": 58652,
+      "label": 0,
+      "tokens": 11,
+      "sentence": "just utter ` uhhh , ' "
+    },
+    {
+      "index": 32242,
+      "label": 0,
+      "tokens": 62,
+      "sentence": "blue crush has all the trappings of an energetic , extreme-sports adventure , but ends up more of a creaky `` pretty woman '' retread , with the emphasis on self-empowering schmaltz and big-wave surfing that gives pic its title an afterthought . "
+    }
+  ],
+  "embedding_diversity": 0.8736230450890288
+}

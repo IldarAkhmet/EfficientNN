@@ -1,0 +1,27 @@
+{
+  "method": "medium_difficulty",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 6,
+  "best_val_accuracy": 0.9174311926605505,
+  "best_val_f1": 0.9168591224018475,
+  "final_val_accuracy": 0.9174311926605505,
+  "final_val_f1": 0.9168591224018475,
+  "final_val_loss": 0.5569915422833169,
+  "train_seconds": 266.9741909997538,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 1086860,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed",
+  "selection_seconds": 0.005630199913866818,
+  "proxy_seconds": 61.112411899957806,
+  "proxy_model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "hard_fraction_requested": null,
+  "selection_rule": "Uniform sample from loss ranks [40%, 60%) within each class; ties broken by train index",
+  "notes": "Proxy scores reused; proxy time is a shared one-time cost."
+}

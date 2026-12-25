@@ -1,0 +1,35 @@
+{
+  "method": "longest",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 28,
+  "length_median": 35.0,
+  "length_mean": 36.37921306607275,
+  "length_p90": 46.0,
+  "length_max": 68,
+  "mean_proxy_loss": 0.046025318000773564,
+  "examples": [
+    {
+      "index": 48,
+      "label": 1,
+      "tokens": 28,
+      "sentence": "proves once again he has n't lost his touch , bringing off a superb performance in an admittedly middling film . "
+    },
+    {
+      "index": 11945,
+      "label": 1,
+      "tokens": 35,
+      "sentence": "dogtown & z-boys evokes the blithe rebel fantasy with the kind of insouciance embedded in the sexy demise of james dean . "
+    },
+    {
+      "index": 42423,
+      "label": 1,
+      "tokens": 68,
+      "sentence": "it 's hard to imagine anyone managing to steal a movie not only from charismatic rising star jake gyllenhaal but also from accomplished oscar winners susan sarandon , dustin hoffman and holly hunter , yet newcomer ellen pompeo pulls off the feat with aplomb . "
+    }
+  ],
+  "embedding_diversity": 0.7776552315081666
+}

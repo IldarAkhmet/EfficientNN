@@ -1,0 +1,35 @@
+{
+  "method": "random50_hard50",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 10.0,
+  "length_mean": 13.571195248700816,
+  "length_p90": 27.0,
+  "length_max": 65,
+  "mean_proxy_loss": 0.39842091197884955,
+  "examples": [
+    {
+      "index": 331,
+      "label": 1,
+      "tokens": 4,
+      "sentence": "men "
+    },
+    {
+      "index": 60327,
+      "label": 0,
+      "tokens": 10,
+      "sentence": "since freddy got fingered "
+    },
+    {
+      "index": 19493,
+      "label": 1,
+      "tokens": 65,
+      "sentence": "'s hard to imagine anyone managing to steal a movie not only from charismatic rising star jake gyllenhaal but also from accomplished oscar winners susan sarandon , dustin hoffman and holly hunter , yet newcomer ellen pompeo pulls off the feat with aplomb "
+    }
+  ],
+  "embedding_diversity": 0.8497564539484721
+}

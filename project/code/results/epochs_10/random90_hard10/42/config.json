@@ -1,0 +1,13 @@
+{
+  "method": "random90_hard10",
+  "seed": 42,
+  "epochs": 10,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "max_length": 128,
+  "save_model": false,
+  "indices_path": "D:\\Projects\\ITMO\\EfficientNN\\project\\data_efficiency\\results\\epochs_10\\random90_hard10\\42\\indices.json",
+  "model": "answerdotai/ModernBERT-base",
+  "n_train": 6735,
+  "device": "NVIDIA GeForce RTX 5060 Ti"
+}

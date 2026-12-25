@@ -1,0 +1,35 @@
+{
+  "method": "uncertainty_entropy",
+  "n": 6735,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "length_min": 4,
+  "length_median": 10.0,
+  "length_mean": 12.685820341499628,
+  "length_p90": 24.0,
+  "length_max": 64,
+  "mean_proxy_loss": 0.3087837449072965,
+  "examples": [
+    {
+      "index": 331,
+      "label": 1,
+      "tokens": 4,
+      "sentence": "men "
+    },
+    {
+      "index": 15248,
+      "label": 1,
+      "tokens": 10,
+      "sentence": "'s gone to manhattan and hell "
+    },
+    {
+      "index": 7444,
+      "label": 1,
+      "tokens": 64,
+      "sentence": "( city ) reminds us how realistically nuanced a robert de niro performance can be when he is not more lucratively engaged in the shameless self-caricature of ` analyze this ' ( 1999 ) and ` analyze that , ' promised ( or threatened ) for later this year . "
+    }
+  ],
+  "embedding_diversity": 0.8579820979870516
+}

@@ -1,0 +1,21 @@
+{
+  "method": "shortest",
+  "fraction": 0.10000148480304087,
+  "n_train": 6735,
+  "seed": 42,
+  "best_epoch": 5,
+  "best_val_accuracy": 0.7981651376146789,
+  "best_val_f1": 0.7659574468085106,
+  "final_val_accuracy": 0.7935779816513762,
+  "final_val_f1": 0.7560975609756098,
+  "final_val_loss": 0.778107238198639,
+  "train_seconds": 229.7713507997105,
+  "optimizer_steps": 2110,
+  "processed_examples": 67350,
+  "processed_tokens": 351510,
+  "class_counts": {
+    "0": 2978,
+    "1": 3757
+  },
+  "status": "completed"
+}
